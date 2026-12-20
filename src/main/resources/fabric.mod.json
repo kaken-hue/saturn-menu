@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "saturnmenu",
+	"version": "${version}",
+	"name": "Saturn Menu",
+	"description": "A red animated Saturn menu (press 7). The Hand button opens a menu of knives that replace the sword textures.",
+	"authors": ["Me"],
+	"license": "CC0-1.0",
+	"icon": "assets/saturnmenu/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.saturnmenu.SaturnMenuClient"]
+	},
+	"mixins": [
+		{
+			"config": "saturnmenu.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
